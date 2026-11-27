@@ -4,6 +4,8 @@ A clean and responsive **Expense Tracker Web Application** built using **HTML, C
 Developed for an **SRKK assignment**, inspired by their reference screenshots.  
 It allows users to record daily expenses, view totals by year, and visualize monthly spending through an interactive bar chart.
 
+<img width="679" height="591" alt="image" src="https://github.com/user-attachments/assets/2ad31f28-c154-43ea-91f1-6dcbca6e2826" />
+
 ---
 
 ## 🚀 Features
